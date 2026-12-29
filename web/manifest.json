@@ -1,0 +1,10 @@
+{
+  "name": "車窓ラン",
+  "short_name": "車窓ラン",
+  "start_url": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#dfe3e7",
+  "theme_color": "#dfe3e7",
+  "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]
+}

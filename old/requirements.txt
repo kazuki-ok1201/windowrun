@@ -1,0 +1,7 @@
+opencv-python
+numpy
+sounddevice
+# スマホ版（web/index.html）を app.py で公開するとき
+flask
+pyngrok
+qrcode
